@@ -1,0 +1,5 @@
+{
+  "name": "Extinguisher Flight Sim",
+  "description": "A high-fidelity 3D simulation of zero-gravity flight propelled by a fire extinguisher, featuring physics-based movement and dynamic particle effects.",
+  "requestFramePermissions": []
+}
